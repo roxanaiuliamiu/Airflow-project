@@ -1,0 +1,7 @@
+logs/
+plugins/
+raw_files/
+clean_data/
+__pycache__/
+*.pyc
+.env
